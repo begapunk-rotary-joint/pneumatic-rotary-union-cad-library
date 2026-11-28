@@ -1,0 +1,141 @@
+# BEGAPUNK Pneumatic Rotary Union CAD Library & Selector
+
+Official public 2D outline drawings (PDF), 3D STEP AP214 models, structured specification data (`catalog/models.json`), and CLI selector for **23 standard pneumatic rotary unions** manufactured by **[Ningbo Begapunk Pneumatic Components Co., Ltd.](https://www.begapunk.com/)** (Ningbo, China).
+
+[![Official Website](https://img.shields.io/badge/Website-begapunk.com-0f4c81?style=flat-square)](https://www.begapunk.com/)
+[![Models](https://img.shields.io/badge/Catalog_Models-23_(1--16_Passages)-1d4ed8?style=flat-square)](https://www.begapunk.com/products.html)
+[![High Speed](https://img.shields.io/badge/Clearance_Seal-Up_to_3000_RPM-047857?style=flat-square)](https://www.begapunk.com/clearance-seal-rotary-unions.html)
+[![Request Quote](https://img.shields.io/badge/RFQ-Request_Engineering_Review-ea580c?style=flat-square)](https://www.begapunk.com/contact.html)
+
+---
+
+## Quick Links
+
+- **Official Catalog**: [https://www.begapunk.com/products.html](https://www.begapunk.com/products.html)
+- **Side-by-Side Comparison**: [https://www.begapunk.com/product-comparison.html](https://www.begapunk.com/product-comparison.html)
+- **High-Speed Clearance-Seal Series (Up to 3000 RPM)**: [https://www.begapunk.com/clearance-seal-rotary-unions.html](https://www.begapunk.com/clearance-seal-rotary-unions.html)
+- **Custom Hydraulic Rotary Unions (Up to 30 MPa, 2–12 Passages)**: [https://www.begapunk.com/custom-hydraulic-rotary-unions.html](https://www.begapunk.com/custom-hydraulic-rotary-unions.html)
+- **2026 Full Catalog PDF**: [`docs/Begapunk-Rotary-Joint-Catalog-2026-RevC.pdf`](docs/Begapunk-Rotary-Joint-Catalog-2026-RevC.pdf)
+- **Installation Manual PDF**: [`docs/Begapunk_Rotary_Joint_Installation_Manual.pdf`](docs/Begapunk_Rotary_Joint_Installation_Manual.pdf)
+- **Request Quotation / Custom Drawing Review**: [https://www.begapunk.com/contact.html](https://www.begapunk.com/contact.html) · `sales@begapunk.com`
+
+---
+
+## 1. Contact-Seal Pneumatic Rotary Unions (17 Models, 1–10 Passages)
+
+Designed for OEM machinery such as laser tube cutting rear chucks, CNC pneumatic clamping fixtures, rotary indexing tables, bottle capping heads, and packaging machinery.
+
+| Model | Passages | Media | Max Pressure | Max Speed | Verified Bore | Envelope | Ports | CAD / Drawing |
+|---|---|---|---:|---:|---:|---|---|---|
+| [**BP-1P-0003**](https://www.begapunk.com/BP-1P-0003.html) | 1P | Air, Oil, Water | 1 MPa | 500 RPM | — | Hex 34 x 66.7 mm | 1 x G3/8 inlet; 1 x M10x1.5 outlet | [PDF](cad/contact-seal/BP-1P-0003.pdf) · [STEP](cad/contact-seal/BP-1P-0003.step) |
+| [**BP-1P-0006**](https://www.begapunk.com/BP-1P-0006.html) | 1P | Air | 1 MPa | 300 RPM | — | OD 39 x 50 mm | 1 x G1/8 inlet; 8 x G1/8 outlets | [PDF](cad/contact-seal/BP-1P-0006.pdf) · [STEP](cad/contact-seal/BP-1P-0006.step) |
+| [**BP-2P-0001**](https://www.begapunk.com/BP-2P-0001.html) | 2P | Air | 1 MPa | 200 RPM | — | OD 49 x 69 mm | 2 x G1/8 inlet; 2 x G1/8 outlet | [PDF](cad/contact-seal/BP-2P-0001.pdf) · [STEP](cad/contact-seal/BP-2P-0001.step) |
+| [**BP-2P-0002**](https://www.begapunk.com/BP-2P-0002.html) | 2P | Air | 1 MPa | 200 RPM | — | OD 64 x 61.2 mm | 2 x G1/8 side; 3 x G1/8 end-face; 1 x G1/4 central shaft port | [PDF](cad/contact-seal/BP-2P-0002.pdf) · [STEP](cad/contact-seal/BP-2P-0002.step) |
+| [**BP-2P-08-0001**](https://www.begapunk.com/BP-2P-08-0001.html) | 2P | Air | 1 MPa | 200 RPM | Ø8 mm | OD 56 x 66 mm | 2 x G1/8 inlet; 2 x G1/8 outlet | [PDF](cad/contact-seal/BP-2P-08-0001.pdf) · [STEP](cad/contact-seal/BP-2P-08-0001.step) |
+| [**BP-2P-16-0001**](https://www.begapunk.com/BP-2P-16-0001.html) | 2P | Air | 1 MPa | 200 RPM | Ø16 mm | OD 59 x 69 mm | 2 x G1/8 inlet; 2 x G1/8 outlet | [PDF](cad/contact-seal/BP-2P-16-0001.pdf) · [STEP](cad/contact-seal/BP-2P-16-0001.step) |
+| [**BP-2P-30-0001**](https://www.begapunk.com/BP-2P-30-0001.html) | 2P | Air | 1 MPa | 150 RPM | Ø30 mm | OD 76 x 70 mm | 2 x G1/8 inlet; 2 x G1/8 outlet | [PDF](cad/contact-seal/BP-2P-30-0001.pdf) · [STEP](cad/contact-seal/BP-2P-30-0001.step) |
+| [**BP-2P-50-0001**](https://www.begapunk.com/BP-2P-50-0001.html) | 2P | Air | 1 MPa | 100 RPM | Ø50 mm | OD 119 x 105 mm | 2 x G1/8 inlet; 2 x G1/8 outlet | [PDF](cad/contact-seal/BP-2P-50-0001.pdf) · [STEP](cad/contact-seal/BP-2P-50-0001.step) |
+| [**BP-2P-95-0005**](https://www.begapunk.com/BP-2P-95-0005.html) | 2P | Air | 1 MPa | 200 RPM | — | OD 162 x 86 mm | 2 x G1/8 inlet (clamp/release); 4 x dia 4 mm outlets | [PDF](cad/contact-seal/BP-2P-95-0005.pdf) · [STEP](cad/contact-seal/BP-2P-95-0005.step) |
+| [**BP-2P-130-0001**](https://www.begapunk.com/BP-2P-130-0001.html) | 2P | Air | 5 MPa | 80 RPM | — | OD 230 x 131 mm | 2 x G1/8 (side A); 2 x G1/8 (side B) | [PDF](cad/contact-seal/BP-2P-130-0001.pdf) · [STEP](cad/contact-seal/BP-2P-130-0001.step) |
+| [**BP-3P-0004**](https://www.begapunk.com/BP-3P-0004.html) | 3P | Air | 1 MPa | 200 RPM | — | OD 55 x 82 mm | 3 x G1/8 inlet; 3 x G1/8 outlet | [PDF](cad/contact-seal/BP-3P-0004.pdf) · [STEP](cad/contact-seal/BP-3P-0004.step) |
+| [**BP-3P-0006**](https://www.begapunk.com/BP-3P-0006.html) | 3P | Air | 1 MPa | 200 RPM | — | OD 64 x 78 mm | 3 x G1/4 inlet; 3 x G1/4 outlet | [PDF](cad/contact-seal/BP-3P-0006.pdf) · [STEP](cad/contact-seal/BP-3P-0006.step) |
+| [**BP-3P-0007**](https://www.begapunk.com/BP-3P-0007.html) | 3P | Air | 1 MPa | 200 RPM | — | OD 78.9 x 63.9 mm | 3 x G1/8 inlet; 3 x G1/8 outlet | [PDF](cad/contact-seal/BP-3P-0007.pdf) · [STEP](cad/contact-seal/BP-3P-0007.step) |
+| [**BP-3P-S06-0001**](https://www.begapunk.com/BP-3P-S06-0001.html) | 3P + 6 leads | Air | 1 MPa | 200 RPM | — | OD 53.95 x 99.8 mm | 3 x dia 4 mm air outlets + 6 electrical leads | [PDF](cad/contact-seal/BP-3P-S06-0001.pdf) · [STEP](cad/contact-seal/BP-3P-S06-0001.step) |
+| [**BP-4P-30-0001**](https://www.begapunk.com/BP-4P-30-0001.html) | 4P | Air | 1 MPa | 200 RPM | Ø30 mm | OD 99 x 138 mm | 4 x G1/8 (face A); 4 x G1/8 (face B) | [PDF](cad/contact-seal/BP-4P-30-0001.pdf) · [STEP](cad/contact-seal/BP-4P-30-0001.step) |
+| [**BP-8P-0001**](https://www.begapunk.com/BP-8P-0001.html) | 8P | Air | 1 MPa | 200 RPM | — | OD 54 x 152.8 mm | 8 x G1/8 inlet; 8 x G1/8 outlet | [PDF](cad/contact-seal/BP-8P-0001.pdf) · [STEP](cad/contact-seal/BP-8P-0001.step) |
+| [**BP-10P-0001**](https://www.begapunk.com/BP-10P-0001.html) | 10P | Air | 1 MPa | 100 RPM | — | OD 80 x 217 mm | 20 x G1/8 (10 in + 10 out; 8 mm OD push-in fittings included) | [PDF](cad/contact-seal/BP-10P-0001.pdf) · [STEP](cad/contact-seal/BP-10P-0001.step) |
+
+> **Notes**:
+> - `BP-2P-0002` routes two independent rotary passages plus one shaft-only central passage (bidirectional).
+> - `BP-3P-S06-0001` combines 3 pneumatic passages with 6 electrical leads; electrical circuit ratings are confirmed per order.
+> - `BP-2P-95-0005` center bore geometry should be confirmed directly against [`BP-2P-95-0005.pdf`](cad/contact-seal/BP-2P-95-0005.pdf).
+
+---
+
+## 2. Non-Contact Metal Clearance-Seal Rotary Unions (6 Models, Up to 3000 RPM)
+
+Built with a blue-anodized aluminum alloy housing and stainless steel rotor running on a precision non-contact metal clearance seal. Requires **no lubrication** and supports compressed air from **-0.1 MPa (vacuum) to 1.0 MPa** at **-10 to +80 °C**.
+
+> **Engineering Disclosure**: Because a metal clearance seal operates without elastomer contact, a slight controlled air leakage is inherent to the design. See the [Non-Contact Clearance-Seal Technical Guide](https://www.begapunk.com/blog-non-contact-clearance-seal-rotary-union.html).
+
+| Model | Passages | Pressure Range | Max Speed | Envelope | Ports | Weight | CAD / Drawing |
+|---|---|---|---:|---|---|---:|---|
+| [**BP-1P-14-0001**](https://www.begapunk.com/BP-1P-14-0001.html) | 1P | -0.1 to 1 MPa | **3000 RPM** | OD 14 x 34 mm | M5 x 0.8 (end A); M5 x 0.8 & R1/8 male (end B) | 25 g | [PDF](cad/clearance-seal/BP-1P-14-0001.pdf) · [STEP](cad/clearance-seal/BP-1P-14-0001.step) |
+| [**BP-2P-35-0001**](https://www.begapunk.com/BP-2P-35-0001.html) | 2P | -0.1 to 1 MPa | **2000 RPM** | OD 35 x 50 mm | 2 x M5x0.8 stator; 2 x M5x0.8 rotor | 160 g | [PDF](cad/clearance-seal/BP-2P-35-0001.pdf) · [STEP](cad/clearance-seal/BP-2P-35-0001.step) |
+| [**BP-4P-44-0001**](https://www.begapunk.com/BP-4P-44-0001.html) | 4P | -0.1 to 1 MPa | **1500 RPM** | OD 44 x 70 mm | 4 x M5x0.8 stator; 4 x M5x0.8 rotor | 390 g | [PDF](cad/clearance-seal/BP-4P-44-0001.pdf) · [STEP](cad/clearance-seal/BP-4P-44-0001.step) |
+| [**BP-8P-49-0001**](https://www.begapunk.com/BP-8P-49-0001.html) | 8P | -0.1 to 1 MPa | **900 RPM** | OD 49 x 105 mm | 8 x M5x0.8 stator; 8 x M5x0.8 rotor | 760 g | [PDF](cad/clearance-seal/BP-8P-49-0001.pdf) · [STEP](cad/clearance-seal/BP-8P-49-0001.step) |
+| [**BP-12P-54-0001**](https://www.begapunk.com/BP-12P-54-0001.html) | 12P | -0.1 to 1 MPa | **600 RPM** | OD 54 x 140 mm | 12 x M5x0.8 stator; 12 x M5x0.8 rotor | 1260 g | [PDF](cad/clearance-seal/BP-12P-54-0001.pdf) · [STEP](cad/clearance-seal/BP-12P-54-0001.step) |
+| [**BP-16P-64-0001**](https://www.begapunk.com/BP-16P-64-0001.html) | 16P | -0.1 to 1 MPa | **200 RPM** | OD 64 x 187.5 mm | 16 x M5x0.8 stator; 16 x M5x0.8 rotor | 2800 g | [PDF](cad/clearance-seal/BP-16P-64-0001.pdf) · [STEP](cad/clearance-seal/BP-16P-64-0001.step) |
+
+---
+
+## 3. Command-Line Model Selector (Zero Dependencies)
+
+Engineers can query all 23 models locally using Python 3 (standard library only) or parse [`catalog/models.json`](catalog/models.json) directly:
+
+```bash
+# Find 2-passage models with >= 16 mm through-bore at 150 RPM
+python tools/select_rotary_union.py --passages 2 --rpm 150 --bore 16
+
+# Find high-speed clearance-seal models supporting >= 1200 RPM
+python tools/select_rotary_union.py --series clearance-seal --rpm 1200
+
+# Find pneumatic-electric hybrid models
+python tools/select_rotary_union.py --electrical
+
+# Export filtered results as JSON for CAD/BOM scripts
+python tools/select_rotary_union.py --min-passages 4 --json
+```
+
+---
+
+## 4. Repository Layout
+
+```text
+.
+├── README.md                                        # Master catalog index & engineering overview
+├── catalog/
+│   └── models.json                                  # Machine-readable specs for all 23 models
+├── cad/
+│   ├── contact-seal/                                # 17 models: 2D PDF + 3D STEP AP214
+│   ├── clearance-seal/                              # 6 models: 2D PDF + 3D STEP AP214
+│   └── SHA256SUMS.txt                               # File integrity checksums
+├── docs/
+│   ├── Begapunk-Rotary-Joint-Catalog-2026-RevC.pdf
+│   └── Begapunk_Rotary_Joint_Installation_Manual.pdf
+└── tools/
+    └── select_rotary_union.py                       # Zero-dependency CLI model selector
+```
+
+---
+
+## 5. Engineering Guides & Multilingual Documentation
+
+- [How to Select a Pneumatic Rotary Joint (5 Key Parameters)](https://www.begapunk.com/blog-rotary-joint-selection.html)
+- [Rotary Union Seal Types: O-Ring, Lip Seal & Spring-Energized PTFE](https://www.begapunk.com/blog-rotary-union-seal-types.html)
+- [Preventing Air Hose Twisting on Rotating Machinery](https://www.begapunk.com/blog-prevent-air-hose-twisting.html)
+- [Installation Guide: Anti-Rotation Bracket, Hose Stress & Alignment](https://www.begapunk.com/installation.html)
+- [100% Passage-by-Passage Leak Testing Process](https://www.begapunk.com/production-inspection-testing.html)
+- [Application Case Studies](https://www.begapunk.com/case-studies.html)
+
+**Website Language Editions**: [English](https://www.begapunk.com/) · [Deutsch](https://www.begapunk.com/de/) · [Français](https://www.begapunk.com/fr/) · [日本語](https://www.begapunk.com/ja/) · [Русский](https://www.begapunk.com/ru/)
+
+**Other Official Engineering Profiles**: [3D ContentCentral](https://www.3dcontentcentral.com/Contributors.aspx?id=4268276) · [YouTube (@BEGAPUNKRotaryJointsTV)](https://www.youtube.com/@BEGAPUNKRotaryJointsTV) · [LinkedIn](https://www.linkedin.com/company/begapunk-rotary-joints/)
+
+---
+
+## About BEGAPUNK
+
+**Ningbo Begapunk Pneumatic Components Co., Ltd.** (established April 2022 in Ningbo, Zhejiang, China) is a direct CNC manufacturing workshop specializing in standard and custom pneumatic rotary unions (1–16 passages) and custom hydraulic rotary unions (up to 30 MPa).
+
+- **MOQ**: 1 piece for catalog and custom evaluations
+- **Quality Control**: Every finished pneumatic unit is leak-tested passage by passage with compressed air at 1.0 MPa, laser-serialized, and shipped with a factory inspection report
+- **Lead Time**: Typically 20 calendar days after payment for standard catalog production (in-stock items ship promptly)
+- **Warranty**: 12 months from customer receipt
+
+---
+
+## CAD & License Notice
+
+- Software scripts (`tools/`) and structured index data (`catalog/models.json`) are licensed under the [MIT License](LICENSE).
+- Downloadable STEP AP214 files and 2D PDF outline drawings are provided for nominal interface fit checks and machine integration reference only; they are not manufacturing drawings. Maximum published ratings do not establish suitability at every combined pressure/speed/duty-cycle point — please [contact our engineers](https://www.begapunk.com/contact.html) for application review.
