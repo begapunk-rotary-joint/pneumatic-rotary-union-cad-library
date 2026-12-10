@@ -9,7 +9,12 @@
     "email": "sales@begapunk.com",
     "warranty": "12 months from customer receipt",
     "moq": 1,
-    "testing": "100% passage-by-passage compressed-air leak test at 1.0 MPa before shipment; serialized with factory inspection report"
+    "testing": "Contact-seal tested passage by passage at 1.0 MPa; non-contact clearance-seal verified against engineered airflow and functional criteria",
+    "uscc": "91330201MABLQR5K7U",
+    "phone": "+86 183 6842 5342",
+    "address": "No. 665 Youdian Road, Andong Town, Hangzhou Bay New Area, Ningbo, Zhejiang 315327, China",
+    "leadTime": "Catalog lead time 20 calendar days (custom up to 30 days)",
+    "commercialTerms": "MOQ 1 unit · Catalog lead time 20 calendar days (custom up to 30 days) · 12-month warranty from receipt"
   },
   "cadNotice": "Downloadable STEP AP214 models and 2D PDF outline drawings support nominal interface fit checks. Confirm final application requirements against the current model drawing before production.",
   "modelCount": 23,
@@ -36,7 +41,14 @@
       "notes": "Single-passage compact hex body; drawing-listed media: air, oil, water.",
       "productUrl": "https://www.begapunk.com/BP-1P-0003.html",
       "pdfPath": "cad/contact-seal/BP-1P-0003.pdf",
-      "stepPath": "cad/contact-seal/BP-1P-0003.step"
+      "stepPath": "cad/contact-seal/BP-1P-0003.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-1P-0003.html",
+        "de": "https://www.begapunk.com/de/BP-1P-0003.html",
+        "fr": "https://www.begapunk.com/fr/BP-1P-0003.html",
+        "ja": "https://www.begapunk.com/ja/BP-1P-0003.html",
+        "ru": "https://www.begapunk.com/ru/BP-1P-0003.html"
+      }
     },
     {
       "model": "BP-1P-0006",
@@ -58,7 +70,14 @@
       "notes": "1-inlet, 8-outlet rotary air distributor.",
       "productUrl": "https://www.begapunk.com/BP-1P-0006.html",
       "pdfPath": "cad/contact-seal/BP-1P-0006.pdf",
-      "stepPath": "cad/contact-seal/BP-1P-0006.step"
+      "stepPath": "cad/contact-seal/BP-1P-0006.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-1P-0006.html",
+        "de": "https://www.begapunk.com/de/BP-1P-0006.html",
+        "fr": "https://www.begapunk.com/fr/BP-1P-0006.html",
+        "ja": "https://www.begapunk.com/ja/BP-1P-0006.html",
+        "ru": "https://www.begapunk.com/ru/BP-1P-0006.html"
+      }
     },
     {
       "model": "BP-2P-0001",
@@ -80,7 +99,14 @@
       "notes": "Compact 2-passage solid-shaft pneumatic rotary union.",
       "productUrl": "https://www.begapunk.com/BP-2P-0001.html",
       "pdfPath": "cad/contact-seal/BP-2P-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-0001.step"
+      "stepPath": "cad/contact-seal/BP-2P-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-0001.html"
+      }
     },
     {
       "model": "BP-2P-0002",
@@ -102,7 +128,14 @@
       "notes": "2 rotary air passages plus 1 shaft-only central passage; bidirectional airflow.",
       "productUrl": "https://www.begapunk.com/BP-2P-0002.html",
       "pdfPath": "cad/contact-seal/BP-2P-0002.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-0002.step"
+      "stepPath": "cad/contact-seal/BP-2P-0002.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-0002.html",
+        "de": "https://www.begapunk.com/de/BP-2P-0002.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-0002.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-0002.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-0002.html"
+      }
     },
     {
       "model": "BP-2P-08-0001",
@@ -124,7 +157,14 @@
       "notes": "8 mm through-bore; widely used on laser tube cutting rear chucks. 4 x M4 mounting.",
       "productUrl": "https://www.begapunk.com/BP-2P-08-0001.html",
       "pdfPath": "cad/contact-seal/BP-2P-08-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-08-0001.step"
+      "stepPath": "cad/contact-seal/BP-2P-08-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-08-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-08-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-08-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-08-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-08-0001.html"
+      }
     },
     {
       "model": "BP-2P-16-0001",
@@ -146,7 +186,14 @@
       "notes": "16 mm through-bore; used in rotary capping heads and indexing fixtures.",
       "productUrl": "https://www.begapunk.com/BP-2P-16-0001.html",
       "pdfPath": "cad/contact-seal/BP-2P-16-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-16-0001.step"
+      "stepPath": "cad/contact-seal/BP-2P-16-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-16-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-16-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-16-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-16-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-16-0001.html"
+      }
     },
     {
       "model": "BP-2P-30-0001",
@@ -168,7 +215,14 @@
       "notes": "30 mm through-bore for shaft or cable routing.",
       "productUrl": "https://www.begapunk.com/BP-2P-30-0001.html",
       "pdfPath": "cad/contact-seal/BP-2P-30-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-30-0001.step"
+      "stepPath": "cad/contact-seal/BP-2P-30-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-30-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-30-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-30-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-30-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-30-0001.html"
+      }
     },
     {
       "model": "BP-2P-50-0001",
@@ -190,7 +244,14 @@
       "notes": "50 mm through-bore with protective shroud and labyrinth for dusty environments.",
       "productUrl": "https://www.begapunk.com/BP-2P-50-0001.html",
       "pdfPath": "cad/contact-seal/BP-2P-50-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-50-0001.step"
+      "stepPath": "cad/contact-seal/BP-2P-50-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-50-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-50-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-50-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-50-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-50-0001.html"
+      }
     },
     {
       "model": "BP-2P-95-0005",
@@ -212,7 +273,14 @@
       "notes": "Large-format 2-passage chuck rotary union; verify center bore geometry against drawing.",
       "productUrl": "https://www.begapunk.com/BP-2P-95-0005.html",
       "pdfPath": "cad/contact-seal/BP-2P-95-0005.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-95-0005.step"
+      "stepPath": "cad/contact-seal/BP-2P-95-0005.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-95-0005.html",
+        "de": "https://www.begapunk.com/de/BP-2P-95-0005.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-95-0005.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-95-0005.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-95-0005.html"
+      }
     },
     {
       "model": "BP-2P-130-0001",
@@ -234,7 +302,14 @@
       "notes": "Heavy-duty 5 MPa pneumatic rotary union for low-speed high-load CNC clamping fixtures.",
       "productUrl": "https://www.begapunk.com/BP-2P-130-0001.html",
       "pdfPath": "cad/contact-seal/BP-2P-130-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-2P-130-0001.step"
+      "stepPath": "cad/contact-seal/BP-2P-130-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-130-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-130-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-130-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-130-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-130-0001.html"
+      }
     },
     {
       "model": "BP-3P-0004",
@@ -256,7 +331,14 @@
       "notes": "3-passage pneumatic rotary union; widely used on laser tube cutting rear chucks.",
       "productUrl": "https://www.begapunk.com/BP-3P-0004.html",
       "pdfPath": "cad/contact-seal/BP-3P-0004.pdf",
-      "stepPath": "cad/contact-seal/BP-3P-0004.step"
+      "stepPath": "cad/contact-seal/BP-3P-0004.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-3P-0004.html",
+        "de": "https://www.begapunk.com/de/BP-3P-0004.html",
+        "fr": "https://www.begapunk.com/fr/BP-3P-0004.html",
+        "ja": "https://www.begapunk.com/ja/BP-3P-0004.html",
+        "ru": "https://www.begapunk.com/ru/BP-3P-0004.html"
+      }
     },
     {
       "model": "BP-3P-0006",
@@ -278,7 +360,14 @@
       "notes": "Higher-flow G1/4 3-passage rotary union.",
       "productUrl": "https://www.begapunk.com/BP-3P-0006.html",
       "pdfPath": "cad/contact-seal/BP-3P-0006.pdf",
-      "stepPath": "cad/contact-seal/BP-3P-0006.step"
+      "stepPath": "cad/contact-seal/BP-3P-0006.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-3P-0006.html",
+        "de": "https://www.begapunk.com/de/BP-3P-0006.html",
+        "fr": "https://www.begapunk.com/fr/BP-3P-0006.html",
+        "ja": "https://www.begapunk.com/ja/BP-3P-0006.html",
+        "ru": "https://www.begapunk.com/ru/BP-3P-0006.html"
+      }
     },
     {
       "model": "BP-3P-0007",
@@ -300,7 +389,14 @@
       "notes": "Low-profile 3-passage rotary union for compact axial envelopes.",
       "productUrl": "https://www.begapunk.com/BP-3P-0007.html",
       "pdfPath": "cad/contact-seal/BP-3P-0007.pdf",
-      "stepPath": "cad/contact-seal/BP-3P-0007.step"
+      "stepPath": "cad/contact-seal/BP-3P-0007.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-3P-0007.html",
+        "de": "https://www.begapunk.com/de/BP-3P-0007.html",
+        "fr": "https://www.begapunk.com/fr/BP-3P-0007.html",
+        "ja": "https://www.begapunk.com/ja/BP-3P-0007.html",
+        "ru": "https://www.begapunk.com/ru/BP-3P-0007.html"
+      }
     },
     {
       "model": "BP-3P-S06-0001",
@@ -322,7 +418,14 @@
       "notes": "Pneumatic-electric hybrid rotary union for sensor-monitored chucks; electrical ratings confirmed per order.",
       "productUrl": "https://www.begapunk.com/BP-3P-S06-0001.html",
       "pdfPath": "cad/contact-seal/BP-3P-S06-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-3P-S06-0001.step"
+      "stepPath": "cad/contact-seal/BP-3P-S06-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-3P-S06-0001.html",
+        "de": "https://www.begapunk.com/de/BP-3P-S06-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-3P-S06-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-3P-S06-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-3P-S06-0001.html"
+      }
     },
     {
       "model": "BP-4P-30-0001",
@@ -344,7 +447,14 @@
       "notes": "4-passage rotary union with 30 mm through-bore.",
       "productUrl": "https://www.begapunk.com/BP-4P-30-0001.html",
       "pdfPath": "cad/contact-seal/BP-4P-30-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-4P-30-0001.step"
+      "stepPath": "cad/contact-seal/BP-4P-30-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-4P-30-0001.html",
+        "de": "https://www.begapunk.com/de/BP-4P-30-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-4P-30-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-4P-30-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-4P-30-0001.html"
+      }
     },
     {
       "model": "BP-8P-0001",
@@ -366,7 +476,14 @@
       "notes": "8-passage pneumatic rotary union for multi-actuator indexing tables.",
       "productUrl": "https://www.begapunk.com/BP-8P-0001.html",
       "pdfPath": "cad/contact-seal/BP-8P-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-8P-0001.step"
+      "stepPath": "cad/contact-seal/BP-8P-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-8P-0001.html",
+        "de": "https://www.begapunk.com/de/BP-8P-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-8P-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-8P-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-8P-0001.html"
+      }
     },
     {
       "model": "BP-10P-0001",
@@ -388,7 +505,14 @@
       "notes": "10 independent compressed-air circuits; approx. 3.4 kg nominal weight including 20 standard fittings.",
       "productUrl": "https://www.begapunk.com/BP-10P-0001.html",
       "pdfPath": "cad/contact-seal/BP-10P-0001.pdf",
-      "stepPath": "cad/contact-seal/BP-10P-0001.step"
+      "stepPath": "cad/contact-seal/BP-10P-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-10P-0001.html",
+        "de": "https://www.begapunk.com/de/BP-10P-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-10P-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-10P-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-10P-0001.html"
+      }
     },
     {
       "model": "BP-1P-14-0001",
@@ -411,7 +535,16 @@
       "notes": "Ultra-compact 3000 RPM non-contact clearance-seal union; slight air leakage is inherent to clearance-seal design.",
       "productUrl": "https://www.begapunk.com/BP-1P-14-0001.html",
       "pdfPath": "cad/clearance-seal/BP-1P-14-0001.pdf",
-      "stepPath": "cad/clearance-seal/BP-1P-14-0001.step"
+      "stepPath": "cad/clearance-seal/BP-1P-14-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-1P-14-0001.html",
+        "de": "https://www.begapunk.com/de/BP-1P-14-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-1P-14-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-1P-14-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-1P-14-0001.html"
+      },
+      "lubrication": "not required",
+      "leakageDisclosure": "slight air leakage is inherent to non-contact clearance design"
     },
     {
       "model": "BP-2P-35-0001",
@@ -434,7 +567,16 @@
       "notes": "High-speed 2-passage non-contact clearance-seal union; up to 2000 RPM.",
       "productUrl": "https://www.begapunk.com/BP-2P-35-0001.html",
       "pdfPath": "cad/clearance-seal/BP-2P-35-0001.pdf",
-      "stepPath": "cad/clearance-seal/BP-2P-35-0001.step"
+      "stepPath": "cad/clearance-seal/BP-2P-35-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-2P-35-0001.html",
+        "de": "https://www.begapunk.com/de/BP-2P-35-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-2P-35-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-2P-35-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-2P-35-0001.html"
+      },
+      "lubrication": "not required",
+      "leakageDisclosure": "slight air leakage is inherent to non-contact clearance design"
     },
     {
       "model": "BP-4P-44-0001",
@@ -457,7 +599,16 @@
       "notes": "High-speed 4-passage non-contact clearance-seal union; up to 1500 RPM.",
       "productUrl": "https://www.begapunk.com/BP-4P-44-0001.html",
       "pdfPath": "cad/clearance-seal/BP-4P-44-0001.pdf",
-      "stepPath": "cad/clearance-seal/BP-4P-44-0001.step"
+      "stepPath": "cad/clearance-seal/BP-4P-44-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-4P-44-0001.html",
+        "de": "https://www.begapunk.com/de/BP-4P-44-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-4P-44-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-4P-44-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-4P-44-0001.html"
+      },
+      "lubrication": "not required",
+      "leakageDisclosure": "slight air leakage is inherent to non-contact clearance design"
     },
     {
       "model": "BP-8P-49-0001",
@@ -480,7 +631,16 @@
       "notes": "High-speed 8-passage non-contact clearance-seal union; up to 900 RPM.",
       "productUrl": "https://www.begapunk.com/BP-8P-49-0001.html",
       "pdfPath": "cad/clearance-seal/BP-8P-49-0001.pdf",
-      "stepPath": "cad/clearance-seal/BP-8P-49-0001.step"
+      "stepPath": "cad/clearance-seal/BP-8P-49-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-8P-49-0001.html",
+        "de": "https://www.begapunk.com/de/BP-8P-49-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-8P-49-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-8P-49-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-8P-49-0001.html"
+      },
+      "lubrication": "not required",
+      "leakageDisclosure": "slight air leakage is inherent to non-contact clearance design"
     },
     {
       "model": "BP-12P-54-0001",
@@ -503,7 +663,16 @@
       "notes": "12-passage non-contact clearance-seal union; up to 600 RPM.",
       "productUrl": "https://www.begapunk.com/BP-12P-54-0001.html",
       "pdfPath": "cad/clearance-seal/BP-12P-54-0001.pdf",
-      "stepPath": "cad/clearance-seal/BP-12P-54-0001.step"
+      "stepPath": "cad/clearance-seal/BP-12P-54-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-12P-54-0001.html",
+        "de": "https://www.begapunk.com/de/BP-12P-54-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-12P-54-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-12P-54-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-12P-54-0001.html"
+      },
+      "lubrication": "not required",
+      "leakageDisclosure": "slight air leakage is inherent to non-contact clearance design"
     },
     {
       "model": "BP-16P-64-0001",
@@ -526,7 +695,16 @@
       "notes": "16-passage non-contact clearance-seal union; up to 200 RPM.",
       "productUrl": "https://www.begapunk.com/BP-16P-64-0001.html",
       "pdfPath": "cad/clearance-seal/BP-16P-64-0001.pdf",
-      "stepPath": "cad/clearance-seal/BP-16P-64-0001.step"
+      "stepPath": "cad/clearance-seal/BP-16P-64-0001.step",
+      "localizedUrls": {
+        "en": "https://www.begapunk.com/BP-16P-64-0001.html",
+        "de": "https://www.begapunk.com/de/BP-16P-64-0001.html",
+        "fr": "https://www.begapunk.com/fr/BP-16P-64-0001.html",
+        "ja": "https://www.begapunk.com/ja/BP-16P-64-0001.html",
+        "ru": "https://www.begapunk.com/ru/BP-16P-64-0001.html"
+      },
+      "lubrication": "not required",
+      "leakageDisclosure": "slight air leakage is inherent to non-contact clearance design"
     }
   ]
 }

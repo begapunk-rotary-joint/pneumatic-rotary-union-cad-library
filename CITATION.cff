@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "BEGAPUNK Pneumatic Rotary Union CAD Library & Selector"
+message: "If you use these 3D STEP AP214 models, 2D outline PDF drawings, or specification datasets in engineering design, simulation, or research, please cite this repository."
+type: dataset
+authors:
+  - name: "Ningbo Begapunk Pneumatic Components Co., Ltd."
+    website: "https://www.begapunk.com/"
+    email: "sales@begapunk.com"
+    city: "Ningbo"
+    region: "Zhejiang"
+    country: "CN"
+repository-code: "https://github.com/begapunk-rotary-joint/pneumatic-rotary-union-cad-library"
+url: "https://www.begapunk.com/products.html"
+abstract: "Public 3D STEP AP214 models, 2D PDF outline drawings, structured JSON specifications, and zero-dependency Python selector CLI for 23 standard pneumatic rotary unions (1-16 passages, contact-seal PTFE/O-ring series and non-contact metal clearance-seal series up to 3,000 RPM; lubrication not required; slight air leakage is inherent to non-contact clearance design)."
+keywords:
+  - pneumatic rotary union
+  - rotary joint
+  - STEP AP214
+  - CAD library
+  - clearance seal
+  - pneumatic chuck
+  - industrial automation
+license: MIT
+version: "2026.12.0"
+date-released: "2026-12-10"
