@@ -7,12 +7,14 @@ Official public 2D outline drawings (PDF), 3D STEP AP214 models, structured spec
 [![High Speed](https://img.shields.io/badge/Clearance_Seal-Up_to_3000_RPM-047857?style=flat-square)](https://www.begapunk.com/clearance-seal-rotary-unions.html)
 [![Request Quote](https://img.shields.io/badge/RFQ-Request_Engineering_Review-ea580c?style=flat-square)](https://www.begapunk.com/contact.html)
 [![MCP Server](https://img.shields.io/badge/MCP_Server-begapunk.com%2Fmcp-7c3aed?style=flat-square)](#3-public-procurement-mcp-server-ai-agent--sourcing-integration)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.begapunk%2Frotary--union--selector-2563eb?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.begapunk%2Frotary-union-selector)
 
 ---
 
 ## Quick Links
 
 - **Public Procurement MCP Server (Streamable HTTP, Read-Only)**: [`https://www.begapunk.com/mcp`](#3-public-procurement-mcp-server-ai-agent--sourcing-integration) (JSON-RPC 2.0 POST, no API key required)
+- **Official MCP Registry**: [`com.begapunk/rotary-union-selector`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.begapunk%2Frotary-union-selector) (`v1.0.0`, `active`)
 - **Machine-Readable AI Index (`llms.txt`)**: [https://www.begapunk.com/llms.txt](https://www.begapunk.com/llms.txt)
 - **Catalog language editions**: [EN](https://www.begapunk.com/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [DE](https://www.begapunk.com/de/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [FR](https://www.begapunk.com/fr/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [JA](https://www.begapunk.com/ja/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [RU](https://www.begapunk.com/ru/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612)
 
@@ -81,6 +83,7 @@ AI sourcing agents, engineering copilots, and automated procurement workflows ca
 ### Endpoint & Protocol
 
 - **Endpoint**: `https://www.begapunk.com/mcp`
+- **Official MCP Registry ID**: `com.begapunk/rotary-union-selector` ([registry record](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.begapunk%2Frotary-union-selector))
 - **Transport**: Stateless Streamable HTTP (`POST`, JSON-RPC 2.0, `Content-Type: application/json`, `Accept: application/json`)
 - **Auth & Access**: Public, read-only, no API key required (request body limit `64 KiB`; rate-limited; never submits forms or sends email)
 - **Supported MCP Protocol Versions**: `2025-06-18`, `2025-03-26`, `2024-11-05`
