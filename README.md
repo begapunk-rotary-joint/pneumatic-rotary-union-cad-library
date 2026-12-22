@@ -1,16 +1,19 @@
 # BEGAPUNK Pneumatic Rotary Union CAD Library & Selector
 
-Official public 2D outline drawings (PDF), 3D STEP AP214 models, structured specification data (`catalog/models.json`), and CLI selector for **23 standard pneumatic rotary unions** manufactured by **[Ningbo Begapunk Pneumatic Components Co., Ltd.](https://www.begapunk.com/)** (Ningbo, China).
+Official public 2D outline drawings (PDF), 3D STEP AP214 models, structured specification data (`catalog/models.json`), CLI selector, and a public read-only **Procurement MCP Server** ([`https://www.begapunk.com/mcp`](#3-public-procurement-mcp-server-ai-agent--sourcing-integration)) for **23 standard pneumatic rotary unions** manufactured by **[Ningbo Begapunk Pneumatic Components Co., Ltd.](https://www.begapunk.com/)** (Ningbo, China).
 
 [![Official Website](https://img.shields.io/badge/Website-begapunk.com-0f4c81?style=flat-square)](https://www.begapunk.com/)
 [![Models](https://img.shields.io/badge/Catalog_Models-23_(1--16_Passages)-1d4ed8?style=flat-square)](https://www.begapunk.com/products.html)
 [![High Speed](https://img.shields.io/badge/Clearance_Seal-Up_to_3000_RPM-047857?style=flat-square)](https://www.begapunk.com/clearance-seal-rotary-unions.html)
 [![Request Quote](https://img.shields.io/badge/RFQ-Request_Engineering_Review-ea580c?style=flat-square)](https://www.begapunk.com/contact.html)
+[![MCP Server](https://img.shields.io/badge/MCP_Server-begapunk.com%2Fmcp-7c3aed?style=flat-square)](#3-public-procurement-mcp-server-ai-agent--sourcing-integration)
 
 ---
 
 ## Quick Links
 
+- **Public Procurement MCP Server (Streamable HTTP, Read-Only)**: [`https://www.begapunk.com/mcp`](#3-public-procurement-mcp-server-ai-agent--sourcing-integration) (JSON-RPC 2.0 POST, no API key required)
+- **Machine-Readable AI Index (`llms.txt`)**: [https://www.begapunk.com/llms.txt](https://www.begapunk.com/llms.txt)
 - **Catalog language editions**: [EN](https://www.begapunk.com/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [DE](https://www.begapunk.com/de/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [FR](https://www.begapunk.com/fr/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [JA](https://www.begapunk.com/ja/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612) · [RU](https://www.begapunk.com/ru/products.html?utm_source=github&utm_medium=cad&utm_campaign=backlink_sprint_202612)
 
 - **Official Catalog**: [https://www.begapunk.com/products.html](https://www.begapunk.com/products.html)
@@ -71,7 +74,80 @@ Built with a blue-anodized aluminum alloy housing and stainless steel rotor runn
 
 ---
 
-## 3. Command-Line Model Selector (Zero Dependencies)
+## 3. Public Procurement MCP Server (AI Agent & Sourcing Integration)
+
+AI sourcing agents, engineering copilots, and automated procurement workflows can query live supplier credentials, filter all 23 standard models, compare options side by side, check custom-hydraulic feasibility, and prepare conflict-checked RFQ briefs through BEGAPUNK's public read-only **Model Context Protocol (MCP)** endpoint.
+
+### Endpoint & Protocol
+
+- **Endpoint**: `https://www.begapunk.com/mcp`
+- **Transport**: Stateless Streamable HTTP (`POST`, JSON-RPC 2.0, `Content-Type: application/json`, `Accept: application/json`)
+- **Auth & Access**: Public, read-only, no API key required (request body limit `64 KiB`; rate-limited; never submits forms or sends email)
+- **Supported MCP Protocol Versions**: `2025-06-18`, `2025-03-26`, `2024-11-05`
+- **Server Info**: `begapunk-procurement-mcp` (`1.0.0`)
+- **Batch Note**: Send single JSON-RPC request objects when using protocol version `2025-06-18` (JSON-RPC batch arrays are rejected in `2025-06-18`).
+
+### Generic MCP Client Configuration
+
+```json
+{
+  "mcpServers": {
+    "begapunk-procurement": {
+      "url": "https://www.begapunk.com/mcp"
+    }
+  }
+}
+```
+
+### Quick `curl` Test Examples
+
+1. **Initialize handshake**:
+
+```bash
+curl -sS -i -X POST https://www.begapunk.com/mcp \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -H "MCP-Protocol-Version: 2025-06-18" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"curl-demo","version":"1.0.0"}}}'
+```
+
+2. **Filter standard models (`search_rotary_unions`)**:
+
+```bash
+curl -sS -X POST https://www.begapunk.com/mcp \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -H "MCP-Protocol-Version: 2025-06-18" \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"search_rotary_unions","arguments":{"medium":"air","minPassages":2,"minThroughBoreMm":16,"limit":5}}}'
+```
+
+### Available Tools (7 Read-Only Tools)
+
+| Tool | Purpose |
+|---|---|
+| `get_supplier_profile` | Official legal entity (`Ningbo Begapunk Pneumatic Components Co., Ltd.`), USCC (`91330201MABLQR5K7U`), China Customs code (`3320260A4H`), warranty/testing/commercial summary, and government verification portals. |
+| `search_rotary_unions` | Filter all 23 standard models by `medium`, passages, pressure, RPM, verified through-bore, radial envelope, `sealPrinciple`, `electricalHybrid`, `hasPublicBulkPrice`, `threadKeyword`, or `query` (resolves legacy alias `BP-2P-95-0001` → `BP-2P-95-0005`). |
+| `get_product_details` | Full verified specifications, 2D PDF / 3D STEP download URLs + SHA-256 checksums, localized URLs & policies (`en`/`de`/`fr`/`ja`/`ru`), and boundary caveats. |
+| `compare_rotary_unions` | Side-by-side engineering comparison matrix for 2 to 6 catalog models. |
+| `check_custom_capability` | Evaluate standard catalog fit vs. standard-model customization (MOQ 1) vs. custom hydraulic-oil rotary unions (up to 30 MPa, 2–12 passages, carbon-fiber PTFE Glyd ring, up to 30 calendar days) vs. manual engineering review. |
+| `search_engineering_guides` | Search engineering selection, installation, sealing, and application guides across 5 locales (`en`/`de`/`fr`/`ja`/`ru`). |
+| `prepare_rfq_brief` | Read-only RFQ helper that flags engineering conflicts (such as airtight sealing requirements against non-contact clearance-seal models or hydraulic pressure against pneumatic catalog models), lists open engineering questions, generates a copy-ready technical brief, and returns a whitelisted `contact.html` prefill URL (never sends email or stores PII). |
+
+### Available Resources & Prompts
+
+- **Resources (4)**: `begapunk://company/profile`, `begapunk://catalog/all`, `begapunk://catalog/policies`, `begapunk://capabilities/custom-hydraulic`
+- **Resource Template (1)**: `begapunk://products/{model}`
+- **Prompts (3)**: `qualify_rotary_union`, `compare_or_replace_model`, `prepare_rfq_brief`
+
+### Engineering & Safety Boundaries
+
+- Do **not** extrapolate hydraulic pressure or RPM ratings from the 23 pneumatic catalog models.
+- Always preserve model-specific caveats (including inherent slight air leakage on non-contact metal clearance-seal models).
+- Do **not** attempt direct automated `POST` requests to `/send_inquiry.php`; use `prepare_rfq_brief` to prepare a human-reviewed RFQ brief and `contact.html` link.
+
+---
+
+## 4. Command-Line Model Selector (Zero Dependencies)
 
 Engineers can query all 23 models locally using Python 3 (standard library only) or parse [`catalog/models.json`](catalog/models.json) directly:
 
@@ -91,7 +167,7 @@ python tools/select_rotary_union.py --min-passages 4 --json
 
 ---
 
-## 4. Repository Layout
+## 5. Repository Layout
 
 ```text
 .
@@ -111,7 +187,7 @@ python tools/select_rotary_union.py --min-passages 4 --json
 
 ---
 
-## 5. Engineering Guides & Multilingual Documentation
+## 6. Engineering Guides & Multilingual Documentation
 
 - [How to Select a Pneumatic Rotary Joint (5 Key Parameters)](https://www.begapunk.com/blog-rotary-joint-selection.html)
 - [Rotary Union Seal Types: O-Ring, Lip Seal & Spring-Energized PTFE](https://www.begapunk.com/blog-rotary-union-seal-types.html)

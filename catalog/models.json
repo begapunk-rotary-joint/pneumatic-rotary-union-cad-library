@@ -6,6 +6,8 @@
     "location": "Ningbo, Zhejiang, China",
     "website": "https://www.begapunk.com/",
     "rfqUrl": "https://www.begapunk.com/contact.html",
+    "mcpEndpoint": "https://www.begapunk.com/mcp",
+    "llmsTxtUrl": "https://www.begapunk.com/llms.txt",
     "email": "sales@begapunk.com",
     "warranty": "12 months from customer receipt",
     "moq": 1,
